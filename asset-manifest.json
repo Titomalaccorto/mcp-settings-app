@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mcp-settings-app/static/css/main.f7fd209b.css",
+    "main.js": "/mcp-settings-app/static/js/main.2ab47f44.js",
+    "static/js/453.13dd747f.chunk.js": "/mcp-settings-app/static/js/453.13dd747f.chunk.js",
+    "index.html": "/mcp-settings-app/index.html",
+    "main.f7fd209b.css.map": "/mcp-settings-app/static/css/main.f7fd209b.css.map",
+    "main.2ab47f44.js.map": "/mcp-settings-app/static/js/main.2ab47f44.js.map",
+    "453.13dd747f.chunk.js.map": "/mcp-settings-app/static/js/453.13dd747f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f7fd209b.css",
+    "static/js/main.2ab47f44.js"
+  ]
+}
